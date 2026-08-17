@@ -1,0 +1,170 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0
+}
+
+body{
+    font-family:"Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN","Hiragino Sans", sans-serif;
+    color:#333;
+    background:#fff;
+    min-height: 100vh;
+    display:flex;
+    flex-direction:column;
+}
+
+.main-content{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:100%
+}
+
+.container{
+    flex:1;
+    width: 100% !important;
+    max-width: 1200px !important;     /* ヘッダーやフッターの最大幅と合わせます */
+    margin: 0 auto !important;        /* 左右の余白を自動調整して中央揃えにします */
+    padding: 30px 40px !important;    /* 上下左右に適度な余白を作ります */
+}
+
+.site-header{
+    width:100%;
+    padding:20px 40px;
+    background-color:#fff;
+}
+
+.header-container{
+    max-width:1200px;
+    margin: 0 auto;
+    border:1px solid #e0e0e0;
+    border-radius:4px;
+    padding:15px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+#logo{
+    font-size:22px;
+    font-weight: bold;
+}
+
+.header-nav{
+    display:flex;
+    align-items: center;
+    gap: 20px;
+    font-size:14px;
+    margin-left:auto;
+    padding:20px;
+}
+
+.nav-link{
+    color:#3b82f6;
+    text-decoration:none;
+}
+
+.nav-link:hover{
+    text-decoration:underline;
+}
+
+.user-info{
+    color:#666;
+    padding-right:20px;
+}
+
+.logout-btn a {
+    background-color:#ef4444;
+    color:#fff !important;
+    border:none;
+    border-radius:6px;
+    padding:8px 16px;
+    font-size:14px;
+    cursor:pointer;
+    transition:background-color 0.2s;
+    text-decoration:none;
+}
+
+.logout-btn:hover{
+    background-color:#dc2626;
+}
+
+.site-footer{
+    width:100%;
+    padding:40px 20px;
+    background-color:rgb(238, 238, 238);
+    text-align:center;
+}
+
+.footer-container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-area{
+    margin-bottom:20px;
+}
+
+.contact-link{
+    background-color:#3b82f6;
+    color:#fff !important;
+    border:none;
+    border-radius:6px;
+    padding:8px 16px;
+    font-size:14px;
+    cursor:pointer;
+    transition:background-color 0.2s;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.footer-link{
+    color:#3b82f6;
+    text-decoration:none;
+}
+
+.link{
+    background-color:#3b82f6;
+    color:#fff !important;
+    border:none;
+    border-radius:6px;
+    padding:8px 16px;
+    font-size:14px;
+    cursor:pointer;
+    transition:background-color 0.2s;
+    text-decoration:none;
+    display:inline-block;
+    margin-top:20px;
+    margin-bottom:20px;
+}
+
+.textbox{
+    width:100%;
+    margin-bottom:20px;
+}
+
+#like-btn{
+    border:none;
+    background-color:#fff;
+    font-size:30px;
+}
+
+.search{
+    align-items:center;
+    width:100%;
+}
+
+.main-content form div {
+    text-align: center;
+    margin-bottom: 15px; /* 入力欄ごとの上下の隙間 */
+}
+
+.search .link{
+    margin-top:5px;
+    margin-bottom:5px;
+}
+
+.textbox1{
+    width:95%
+}
