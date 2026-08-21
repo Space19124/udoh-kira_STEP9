@@ -18,6 +18,8 @@
     <div class="">
         <h4>価格</h4>
         <p>{{ $product -> price }}円</p>
+        <h4>在庫数</h4>
+        <p>{{ $product -> stock}}</p>
     </div>
     <div class=''>
             <form method='POST' action="{{ route('products_confirm')}}" enctype='multipart/form-data'>

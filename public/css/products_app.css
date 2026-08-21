@@ -13,11 +13,30 @@ body{
     flex-direction:column;
 }
 
+.title{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    width:100%;
+}
+
+.mypageLink{
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    width:100%;
+    margin: 0 auto;
+}
+
+.mypageLink .link{
+    margin: 0 auto;
+}
+
 .main-content{
     display:flex;
     flex-direction:column;
     align-items:center;
-    width:100%
+    width:100%;
 }
 
 .container{
@@ -167,4 +186,34 @@ body{
 
 .textbox1{
     width:95%
+}
+
+.table{
+    border-collapse:collapse;
+    width:100%;
+    text-align:left;
+    margin-bottom:20px;
+}
+
+.table th td{
+    padding:12px;
+}
+
+.table tr{
+    border-bottom:1px solid lightgray;
+}
+
+.table1{
+    border-collapse:collapse;
+    width:100%;
+    text-align:left;
+    margin-bottom:60px;
+}
+
+.table1 th td{
+    padding:12px;
+}
+
+.table1 tr{
+    border-bottom:1px solid lightgray;
 }

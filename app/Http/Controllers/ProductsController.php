@@ -90,7 +90,7 @@ class ProductsController extends Controller
                 return $q -> where('price', '<=' ,$maxPrice);
             });
 
-            $products = $query->get();
+            $products = $query->orderBy('asc','id');
             return view('products',compact('products'));
 
         }
@@ -120,7 +120,7 @@ class ProductsController extends Controller
             $product = Product::find($product_id);
 
             if($product->stock < $quantity){
-                return response()->json(['message'=>'在庫が不足しています。'],400);
+                return redirect('/products')->with('success','在庫がないため、購入できませんでした。');
             }
 
             DB::beginTransaction();
@@ -136,7 +136,7 @@ class ProductsController extends Controller
                 DB::commit();
             }catch(\Exception $e) {
                 DB::rollBack();
-                return response()->json(['message'=> $e->getMessage()],500);
+                return redirect('/product')->with('success',"エラーまたは未入力のため購入できませんでした。");
             }
             
             return redirect('/products')->with('success',"購入が完了しました");
@@ -153,8 +153,6 @@ class ProductsController extends Controller
             
                 Mail::to(env('ADMIN_EMAIL'))->send(new ContactMail($data));
             }catch(\Exception $e){
-
-                dd($e->getMessage(), $e->getTraceAsString());
 
                 \Log::error('メール送信エラー',['error' => $e -> getMessage()]);
                 return back()->with('error','メール送信に失敗しました。');
@@ -262,7 +260,7 @@ class ProductsController extends Controller
 
             $product->save();
 
-            return redirect('/products/list/detail')
+            return redirect('/products/list/detail/' . $product->id)
             ->with('success',"{$product->name}の出品内容の変更が完了しました");
         }
 

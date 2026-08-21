@@ -18,7 +18,7 @@
                 <h3>在庫数：{{ $product->stock }}</h3>
                 <h3>商品詳細文</h3>
                 <p>{{ $product->content }}</p>
-                <a href="{{ route('editList',['id'=>$product->id]) }}">出品内容の編集</a>
+                <a href="{{ route('editList',['id'=>$product->id]) }}" class="link">出品内容の編集</a>
                 <form action="{{route('deleteList',$product->id) }}" method="POST" style="display:inline-block">
                     @csrf
                     @method("DELETE")

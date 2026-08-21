@@ -21,7 +21,7 @@
                 </div>
             </form>
         </div>
-        <table border="1">
+        <table border="0" class="table">
             <thead>
                 <tr>
                     <th>ID</th>

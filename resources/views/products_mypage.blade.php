@@ -3,15 +3,15 @@
 @section('title','マイページ')
 
 @section('content')
-<div class='main-content'>
-    <div class="title">
-        <h1>MyPage</h1>
+<div class=''>
+        <h1 class="title">MyPage</h1>
+    <div class="mypageLink">    
             <a href="{{ route('products_account_edit') }}" class="link">アカウント情報の編集</a>
             <a href="{{ route('products_List')}}" class="link">出品する</a>
     </div>
         <div class="">
             <h2>出品商品一覧</h2>
-            <table  border="1">
+            <table  border="0" class="table1">
                 <thead>
                     <tr>
                         <th>ID</th>
@@ -34,7 +34,7 @@
                             NO IMAGE
                             @endif
                         </td>
-                         <td>{{$product->price}}</td>
+                         <td>{{$product->price}}円</td>
                         <td>{{$product->created_at->format('Y-m-d')}}</td>
                         <td><a href="{{ route('detailList',$product->id)}}" class="link">商品詳細</a></td>
                     </tr>
@@ -46,7 +46,7 @@
                 </tbody>
             </table>
             <h2>購入商品一覧</h2>
-            <table border="1">
+            <table border="0" class="table">
                 <thead>
                     <tr>
                         <td>ID</td>
