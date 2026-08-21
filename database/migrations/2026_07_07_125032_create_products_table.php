@@ -19,6 +19,7 @@ return new class extends Migration
             $table->string('image');
             $table->text('content');
             $table->foreignId('user_id');
+            $table->foreignId('company_id')->nullable()->constrained();
             $table->timestamps();
         });
     }

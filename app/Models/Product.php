@@ -19,6 +19,7 @@ class Product extends Model
     public function getOwnProduct($user_id){
         $products = $this->where('user_id','=',$user_id)
         ->with('user')
+        ->orderBy('id','asc')
         ->get();
 
         return $products;
@@ -28,6 +29,7 @@ class Product extends Model
 
         $products = $this->where('user_id','!=', $user_id)
         ->with('user')
+        ->orderBy('id','asc')
         ->get();
 
         return $products;

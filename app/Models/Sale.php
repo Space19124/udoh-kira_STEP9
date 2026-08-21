@@ -13,9 +13,17 @@ class Sale extends Model
         'quantity',
     ];
 
+    public function product(){
+        return $this->belongsTo(Product::class);
+    }
+
+    public function user(){
+
+    }
+
     public function getOwnSale($user_id){
         $sales = $this->where('user_id','=',$user_id)
-        ->with('user')
+        ->with('product.user')
         ->get();
 
         return $sales;

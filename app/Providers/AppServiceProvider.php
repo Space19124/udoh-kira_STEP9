@@ -19,6 +19,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        // 追加：E_NOTICE（通知）レベルの警告をエラーハンドラから除外する
+    error_reporting(E_ALL & ~E_NOTICE);
     }
 }
